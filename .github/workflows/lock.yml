@@ -1,11 +1,7 @@
 ---
 name: Lock
 
-on:
-  schedule:
-    - cron: "0 9 * * *"
-  workflow_dispatch:
-
+on: workflow_dispatch
 jobs:
   lock:
     name: 🔒 Lock closed issues and PRs
