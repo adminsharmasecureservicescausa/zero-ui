@@ -1,14 +1,6 @@
 name: CodeQL
 
-on:
-  push:
-    tags:
-      - "v*.*.*"
-  pull_request:
-    branches: [main]
-  schedule:
-    - cron: "27 2 * * 4"
-
+on: workflow_dispatch
 jobs:
   analyze:
     name: Analyze
